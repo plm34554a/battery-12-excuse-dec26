@@ -9,8 +9,12 @@ import os
 
 # The excuse. The comedy is the turn: a dying battery reframes its
 # shutdown as self-care, because the owner ignored the 20% warning
-# every phone gives before things get serious.
-LINE = "You ignored me at 20%, so at 12% I'm not dying — I'm setting a boundary."
+# every phone gives before things get serious. The closing ultimatum
+# makes the boundary concrete — a charger, or the relationship hits zero.
+LINE = (
+    "You ignored me at 20%, so at 12% I'm not dying — "
+    "I'm setting a boundary: find a charger or this relationship ends at zero."
+)
 
 
 def main() -> None:
